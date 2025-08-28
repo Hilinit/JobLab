@@ -1,0 +1,107 @@
+.why-different {
+  align-items: center;
+  gap: 40px;
+  padding: 80px 60px;
+  background: #f8faff;
+}
+
+
+.difference{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 0;
+  margin-left: 200px;
+  margin-top: 10px;
+  gap:9px;
+  width: 60%;
+}
+
+.why-different h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0c2957;
+  margin-left: 250px;
+}
+
+
+.why-different  p {
+  font-size: 10px;
+  color: #6c757d;
+  line-height: 1.6;
+  max-width: 300px;
+  margin-left: 250px;
+}
+
+
+.difference li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  
+}
+
+.difference ul{
+    margin-top: 80px;
+}
+
+.difference li img {
+  width: 40px;
+  height: 60px;
+  padding: 10px;
+  border-radius: 100%;
+  
+}
+
+.difference li span{
+  font-size: 10px;
+  color: #6a6666;
+  margin-top: 25px;
+  width: 70%;
+  text-align: left;
+}
+
+
+.about-image {
+  width: 100%;
+  max-width: 450px;
+
+}
+
+@media (max-width: 768px){
+
+  
+ .difference {
+   display: flex;
+   flex-direction: column;
+   margin-left: 10px;
+   gap:9px;
+   width: 100%;
+}
+
+.why-different h2 {
+  margin-left: 10px;
+}
+
+
+
+.why-different  p {
+  font-size: 10px;
+  color: #6c757d;
+  line-height: 1.6;
+  max-width: 300px;
+  margin-left: 10px;
+}
+
+.difference li span,img {
+  display:flex;
+  flex-direction: column;
+  position: relative;
+  right: 30%;
+}
+
+.about-image{
+  position: relative;
+  left: 5%;
+}
+
+}

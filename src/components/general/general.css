@@ -1,0 +1,157 @@
+.general-header {
+  position: relative;
+  width: 100%;
+  height: 43vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.general-header h3 {
+  position: relative;
+  color: #000;
+  font-size: 35px;
+  font-weight: 500;
+  margin-right: 900px;
+  z-index: 2;
+}
+
+.g-header-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 77%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.g-header-navbar {
+  position: absolute;
+  top: 20px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  z-index: 100;
+  margin-left: 400px;
+}
+
+.g-header-navbar ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.g-header-navbar ul li {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.g-header-navbar ul li a {
+  text-decoration: none;
+  color: #41464b;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.g-header-navbar ul li a:hover {
+  color: #0d6efd;
+  text-decoration: underline;
+}
+
+.logo {
+  height: 40px;
+  margin-right: 20px;
+}
+
+.join-btn {
+  background: #fff;
+  color: #0d6efd;
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-weight: 800;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.join-btn:hover {
+  background: #0d6efd;
+  color: #fff;
+}
+
+.hidden-menu {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 1000;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  color: #41464b;
+}
+
+@media (max-width: 768px) {
+
+.join-btn  {
+  display: none;
+
+  }
+
+.hidden-menu {
+    display: block; 
+  }
+
+  .g-header-navbar {
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 200px;
+    background: #fff;
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+    z-index: 999;
+    margin-left: 200px;
+    width: 100px;
+  }
+
+  .g-header-navbar.open {
+    display: flex; 
+  }
+
+  .g-header-navbar ul {
+    flex-direction: column;
+    gap: 12px;
+    margin: 0;
+  }
+
+  .g-header-navbar ul li a {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+  }
+
+  .g-header-navbar ul li a:hover {
+    color: #0d6efd;
+  }
+
+  
+.general-header h3{
+  margin-left: 1000px;
+  width: 100%;
+}
+
+}

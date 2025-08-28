@@ -1,0 +1,176 @@
+.footer {
+  color: #001d38;
+  padding: 0 0 20px;
+ 
+}
+
+.search-job {
+  height: 40px;
+  display: flex;
+  text-align: center;
+  padding: 40px 20px;
+  background:#0d6efd;
+  margin-bottom: 40px;
+}
+
+.search-job h2 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-top: 5px;
+  margin-right: 350px;
+  margin-left: 300px;
+  color: #ffffff;
+}
+
+.search-job-btn {
+  background: #0d6efd;
+  color: #fff;
+  padding: 10px 20px;
+  border: 1px solid #ffffff;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+.footer-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px;
+  padding: 0 10%;
+  width: 60%;
+  margin-left: 10%;
+}
+
+.footer-container img {
+  width: 160px;
+  margin-bottom: 20px;
+}
+
+.footer-container p {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #2b2a2a;
+}
+
+.footer-container h3 {
+  font-size: 15px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+
+.footer-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-container ul li {
+  margin-bottom: 12px;
+}
+
+.footer-container ul li a {
+  text-decoration: none;
+  color:#2b2a2a;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.footer-container ul li a:hover {
+  color: #0d6efd;
+  text-decoration: underline;
+}
+
+
+.text {
+  width: 50%;
+  margin-left: 25%;
+  display: flex;
+  text-align: right;
+  margin-top: 12px;
+  padding: 15px 0;
+  border-top: 1px solid #5e5b5b;
+
+}
+
+ 
+.text p {
+  margin-right: 20%;
+  font-size: 12px;
+  color: #2b2a2a;
+}
+
+
+.social-links {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+ 
+}
+
+.social-links li a {
+  color: #2b2a2a;
+  font-size: 15px; 
+  transition: 0.3s;
+}
+
+.social-links li a:hover {
+  color: #0d6efd;
+}
+
+/* ===============Responsive dizayn===================== */
+
+
+@media (max-width: 768px) {
+  
+.footer-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 0 10%;
+  width: 60%;
+  margin-left: 10%;
+}
+
+.text {
+  width: 80%;
+  margin-left: 30%;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+
+}
+
+.text p {
+  margin-right:20%;
+  font-size: 12px;
+  text-align: right;
+  color: #2b2a2a;
+}
+
+.search-job h2 {
+  position: relative;
+  width: 100%;
+  right: 100%;
+  font-size: 15px;
+}
+
+.search-job {
+  display: flex;
+  flex-direction: column;
+}
+
+.search-job-btn {
+ width: 50%;
+ padding: 20px 20px;
+}
+
+.search-job {
+  height: 60px;
+
+
+}
+}
